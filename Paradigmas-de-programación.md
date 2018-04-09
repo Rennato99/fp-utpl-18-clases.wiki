@@ -1,4 +1,5 @@
 # Universidad Técnica Particular de Loja
+![logo UTPL](https://www.utpl.edu.ec/manual_imagen/images/institucional/UTPL-INSTITUCIONAL-FC.png)
 ## Fundamentos de Programación
 
 **Autor:** Renato Balcázar
@@ -41,8 +42,6 @@ El flujo del programa está determinado por sucesos externos (por ejemplo, una a
 La programación modular es un paradigma de programación que consiste en dividir un programa en módulos o subprogramas con el fin de hacerlo más legible y manejable.
 
 Se presenta históricamente como una evolución de la programación estructurada para solucionar problemas de programación más grandes y complejos de lo que esta puede resolver.
-
-
 
 
 ### Bibliografía:
