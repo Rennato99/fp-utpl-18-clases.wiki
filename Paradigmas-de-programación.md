@@ -44,7 +44,7 @@ La programación modular es un paradigma de programación que consiste en dividi
 Se presenta históricamente como una evolución de la programación estructurada para solucionar problemas de programación más grandes y complejos de lo que esta puede resolver.
 
 
-### Bibliografía:
+## Bibliografía:
 Rodriguez C, (11 de Febrero, 2011) “Paradigmas de Programación”. Departamento de Informática Universidad de Valladolid. Valladolid-España. Recuperado el día 08/09/2018 de: www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
 
 Moya R, (9 de Junio, 2012) “Paradigmas de Programación”. Recuperado el día: 08/04/2018 de: www.jarroba.com/paradigmas-de-programacion/
